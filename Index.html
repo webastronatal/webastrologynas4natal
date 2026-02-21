@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de Carta Natal</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- AstroChart (rueda astrológica) -->
+  <script src="https://cdn.jsdelivr.net/npm/@astrodraw/astrochart@3.0.2/dist/astrochart.min.js"></script>
+  <!-- tz-lookup (zona horaria sin API key) -->
+  <script src="https://unpkg.com/tz-lookup@6.0.2/tz.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Generador de Carta Natal</h1>
+      <p>Introduce tus datos de nacimiento</p>
+    </header>
+
+    <!-- Formulario (siempre visible arriba) -->
+    <form id="natalForm" class="natal-form">
+      <div class="field">
+        <label for="fecha">Fecha de nacimiento</label>
+        <input type="date" id="fecha" required>
+      </div>
+
+      <div class="field">
+        <label for="hora">Hora de nacimiento (HH:MM)</label>
+        <input type="time" id="hora" step="60" required>
+      </div>
+
+      <div class="field">
+        <label for="lugar">Lugar de nacimiento</label>
+        <input type="text" id="lugar" placeholder="Ej: Madrid, España" required>
+      </div>
+
+      <button type="submit">Generar Carta Natal</button>
+    </form>
+
+    <!-- Área donde aparecerá el resultado (debajo del formulario) -->
+    <div id="result-area" class="result-area hidden">
+      <div id="status" class="status">Calculando posiciones planetarias...</div>
+      <div id="paper" class="chart-canvas"></div>
+      <div id="planets-list" class="positions">
+        <h3>Posiciones Planetarias</h3>
+        <ul id="planet-details"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

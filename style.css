@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #0f0f1f;
+  color: #e0e0ff;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 3rem);
+  margin-bottom: 0.5rem;
+}
+
+p {
+  opacity: 0.8;
+}
+
+.natal-form {
+  max-width: 480px;
+  margin: 0 auto 3rem;
+  background: rgba(20, 20, 50, 0.6);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #444;
+}
+
+.field {
+  margin-bottom: 1.6rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.9rem;
+  font-size: 1.1rem;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background: #1a1a3a;
+  color: white;
+}
+
+button {
+  width: 100%;
+  padding: 1.1rem;
+  font-size: 1.2rem;
+  background: #6a5aff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #5a4ce0;
+}
+
+.result-area {
+  margin-top: 3rem;
+}
+
+.status {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  min-height: 2rem;
+}
+
+.chart-canvas {
+  width: 100%;
+  max-width: 720px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 2rem;
+  background: #000814;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.7);
+}
+
+.positions {
+  max-width: 600px;
+  margin: 0 auto;
+  background: rgba(30,30,60,0.5);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #444;
+}
+
+.positions h3 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+#planet-details {
+  list-style: none;
+}
+
+#planet-details li {
+  margin: 0.8rem 0;
+  padding: 0.7rem;
+  background: rgba(40,40,80,0.6);
+  border-radius: 8px;
+  font-size: 1.1rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+@media (max-width: 640px) {
+  body { padding: 1rem; }
+  .natal-form { padding: 1.5rem; }
+  .chart-canvas { border-radius: 0; }
+}
